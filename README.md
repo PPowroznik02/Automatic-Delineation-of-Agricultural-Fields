@@ -26,7 +26,8 @@ Celem projektu było zbadanie skuteczności modelu SAM 2 w automatycznym wyznacz
 2. Segmentacja zobrazowań przy użyciu modeli podstawowych i dotrenowanych
 3. Porównanie wyników z danymi referencyjnymi ESA WorldCereal
 4. Ocena dokładności za pomocą metryki **IoU (Intersection over Union)**
-5. Analiza wpływu rozdzielczości i rozmiaru modelu na dokładność oraz czas przetwarzania
+   ![IoU](images/IoU.png)
+6. Analiza wpływu rozdzielczości i rozmiaru modelu na dokładność oraz czas przetwarzania
 
 ![Workflow](images/workflow.png)
 
@@ -39,9 +40,9 @@ Celem projektu było zbadanie skuteczności modelu SAM 2 w automatycznym wyznacz
 
 ## Przykładowe wyniki dla Sentinel-2
 
-![Porównanie segmentacji Sentinel-2](images/comparison_naip.png)
+![Porównanie segmentacji Sentinel-2](images/comparison_sentinel.png)
 
-![Dokładność IoU Sentinel-2](images/accuracy_chart.png)
+![Dokładność IoU Sentinel-2](images/accuracy.png)
 
 ## Technologie
 ![Technologie](images/technologies.png)
