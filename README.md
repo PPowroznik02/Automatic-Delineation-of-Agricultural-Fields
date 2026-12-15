@@ -21,6 +21,7 @@ Celem projektu było zbadanie skuteczności modelu SAM 2 w automatycznym wyznacz
 | Fields of The World | -             | Dane treningowe    |
 
 ## Metodyka
+![Workflow](images/workflow.png)
 
 1. Dotrenowanie (fine-tuning) modeli SAM 2 na zbiorze Fields of The World
 2. Segmentacja zobrazowań przy użyciu modeli podstawowych i dotrenowanych
@@ -29,7 +30,7 @@ Celem projektu było zbadanie skuteczności modelu SAM 2 w automatycznym wyznacz
    ![IoU](images/IoU.png)
 6. Analiza wpływu rozdzielczości i rozmiaru modelu na dokładność oraz czas przetwarzania
 
-![Workflow](images/workflow.png)
+
 
 ## Główne wyniki
 
